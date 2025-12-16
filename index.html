@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryzen Store - Jual Secret Fish & Account Fish It Roblox</title>
+    <style>
+        body { background: #000011; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; text-align: center; display: flex; flex-direction: column; min-height: 100vh; }
+        .page { display: none; }
+        .active { display: block; }
+        .header { font-size: 32px; color: #00FFFF; margin: 40px 0; text-shadow: 0 0 15px #00FFFF; }
+        .logo img { width: 90%; max-width: 500px; border-radius: 20px; border: 4px solid #00FFFF; box-shadow: 0 0 30px #00FFFF; margin: 20px auto; }
+        button { background: #001122; color: #00FFFF; border: 4px solid #00FFFF; border-radius: 25px; padding: 20px; margin: 15px auto; width: 90%; max-width: 450px; font-size: 24px; font-weight: bold; box-shadow: 0 0 25px #00FFFF; cursor: pointer; transition: 0.4s; }
+        button:hover, button:active { transform: scale(1.08); box-shadow: 0 0 45px #00FFFF; }
+        .discord-button { background: #5865F2; color: white; font-weight: bold; font-size: 24px; }
+        .item { background: #001122; border: 4px solid #00FFFF; border-radius: 25px; margin: 20px auto; padding: 25px; width: 90%; max-width: 450px; box-shadow: 0 0 20px #00FFFF; }
+        .item img { width: 100%; border-radius: 15px; margin-bottom: 15px; border: 3px solid #00FFFF; }
+        .item h2 { font-size: 28px; margin: 10px 0; color: white; }
+        .price { color: #00FF00; font-size: 30px; font-weight: bold; margin: 20px 0; }
+        .testi { background: #001122; border: 3px solid #00FFFF; border-radius: 20px; margin: 20px; padding: 30px; box-shadow: 0 0 15px #00FFFF; font-size: 20px; }
+        .testi h3 { color: #00FF00; font-size: 26px; }
+        .success { font-size: 40px; }
+        .back { margin: 40px 0; color: #00FFFF; font-size: 22px; text-decoration: underline; cursor: pointer; }
+        footer { margin-top: auto; padding: 20px; color: #00FFFF; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <!-- Halaman Home (gambar player mancing Worm Fish) -->
+    <div id="home" class="page active">
+        <h1 class="header">WELCOME TO RYZEN STORE</h1>
+        <div class="logo">
+            <img src="https://tr.rbxcdn.com/180DAY-f446c1264701227ae463835b155f44af/768/432/Image/Webp/noFilter" alt="Player Mancing Worm Fish">
+        </div>
+        <button onclick="showPage('sell_secret')">SELL SECRET</button>
+        <button onclick="showPage('all_testi')">ALL TESTI</button>
+        <button onclick="showPage('sell_account')">SELL ACCOUNT GHOSTFIN ROD</button>
+        <button class="discord-button" onclick="window.open('https://discord.gg/qBMaJExJ', '_blank')">💬 JOIN DISCORD GRUP</button>
+        <p style="font-size:18px; margin:20px;">DM admin: <strong>ramazen14_34783</strong></p>
+    </div>
+
+    <!-- Halaman Sell Secret (mirip screenshot kamu!) -->
+    <div id="sell_secret" class="page">
+        <h1 class="header">SELL SECRET FISH</h1>
+        <div class="logo">
+            <img src="https://tr.rbxcdn.com/180DAY-f446c1264701227ae463835b155f44af/768/432/Image/Webp/noFilter" alt="Fish It">
+        </div>
+
+        <div class="item">
+            <img src="https://i.ytimg.com/vi/y_7pD95yGs8/maxresdefault.jpg" alt="Ancient Lochness Hijau Monster Pure">
+            <h2>ANCIENT LOCHNESS</h2>
+            <p class="price">45.000 - 35.000</p>
+        </div>
+
+        <div class="item">
+            <img src="https://tr.rbxcdn.com/180DAY-f446c1264701227ae463835b155f44af/768/432/Image/Webp/noFilter" alt="El Maja / Worm Fish di Air Biru dengan Player">
+            <h2>EL MAJA</h2>
+            <p class="price">25.000 - 15.000</p>
+        </div>
+
+        <div class="item">
+            <img src="https://d1x91p7vw3vuq8.cloudfront.net/itemku-upload/2025828/y3lno6curembigthvk0zo_thumbnail.jpg" alt="Worm Fish Putih Gede">
+            <h2>WORM FISH</h2>
+            <p class="price">30.000 - 20.000</p>
+        </div>
+
+        <button class="discord-button" onclick="window.open('https://discord.gg/qBMaJExJ', '_blank')">ORDER VIA DISCORD</button>
+        <div class="back" onclick="showPage('home')">← Kembali</div>
+    </div>
+
+    <!-- Halaman All Testi -->
+    <div id="all_testi" class="page">
+        <h1 class="header">ALL TESTI</h1>
+        <div class="logo">
+            <img src="https://tr.rbxcdn.com/180DAY-600081d81c133f2c6dc8bb52522f2845/768/432/Image/Webp/noFilter" alt="Fish It">
+        </div>
+
+        <div class="testi">
+            <h3>TESTI 1</h3>
+            <p class="success">SUCCESSFULLY ✅</p>
+            <p>TRADE WORM FISH - EL MAJA<br>Transaksi cepat & aman! Terima kasih admin 🔥</p>
+        </div>
+
+        <div class="testi">
+            <h3>TESTI 2</h3>
+            <p>Akun Ghostfin masuk langsung!<br>Harga nego pas, recommended 👍</p>
+        </div>
+
+        <div class="back" onclick="showPage('home')">← Kembali</div>
+    </div>
+
+    <!-- Halaman Sell Account (1 item Ghostfin) -->
+    <div id="sell_account" class="page">
+        <h1 class="header">SELL ACCOUNT FISH IT + GHOSTFIN ROD</h1>
+        <div class="logo">
+            <img src="https://static.deltiasgaming.com/2025/09/Ghostfin-Rod-in-Rods-inventory-Image-via-Roblox-Corporation.jpg" alt="Ghostfin Rod">
+        </div>
+
+        <div class="item">
+            <img src="https://static.deltiasgaming.com/2025/09/Ghostfin-Rod-in-Rods-inventory-Image-via-Roblox-Corporation.jpg" alt="Ghostfin Rod Inventory">
+            <h2>AKUN + GHOSTFIN ROD (TERKUAT!)</h2>
+            <p>Ghostfin Rod full unlock + secret fish</p>
+            <p class="price">Harga nego – Hubungi admin!</p>
+        </div>
+
+        <button class="discord-button" onclick="window.open('https://discord.gg/qBMaJExJ', '_blank')">NEGO VIA DISCORD</button>
+        <div class="back" onclick="showPage('home')">← Kembali</div>
+    </div>
+
+    <footer>© 2025 Ryzen Store - All Rights Reserved | Discord: discord.gg/qBMaJExJ | Admin: ramazen14_34783</footer>
+
+    <script>
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
+</body>
+</html> 
